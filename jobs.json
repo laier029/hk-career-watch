@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T08:52:50.985674+00:00",
+  "updated_at": "2026-12-06T07:38:05.742970+00:00",
   "employer_count": 97,
   "health": {
-    "last_light_success": "2026-12-05T08:52:50.985674+00:00",
-    "last_attempt": "2026-12-05T08:52:50.985674+00:00",
-    "profile": "full",
-    "failed_sources": 41,
-    "new_count": 74,
-    "changed_count": 13,
+    "last_light_success": "2026-12-06T07:38:05.742970+00:00",
+    "last_attempt": "2026-12-06T07:38:05.742970+00:00",
+    "profile": "light",
+    "failed_sources": 0,
+    "new_count": 0,
+    "changed_count": 0,
     "last_full_success": "2026-12-05T08:52:50.985674+00:00"
   },
   "jobs": [
@@ -184,7 +184,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "recruitment coordinati, interview scheduling",
       "first_seen": "2026-11-07T06:54:37.627498+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -213,7 +213,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/ab3b5830dffda438e46900df4da8505a",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -2391,7 +2391,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Generative AI, AI model evaluation",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -2419,7 +2419,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/707157b43cb4da2a45f35d799de09c57",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -15699,7 +15699,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Financial Markets, FX and Rates",
       "first_seen": "2026-10-17T01:28:06.923873+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -15727,7 +15727,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/59975ed50460d57c7a841cce0cbae9af",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -19141,7 +19141,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data consolidation, Sales reporting",
       "first_seen": "2026-11-15T06:37:14.136251+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -19168,7 +19168,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/fce04ffad1e2481b571c27abc3b13794",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -23012,7 +23012,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Market research, User insights",
       "first_seen": "2026-12-02T21:39:13.557058+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -23039,7 +23039,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/0f904014f705d033b74faa0fd65ad0da",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -25860,7 +25860,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "English language profi, Cantonese language pro",
       "first_seen": "2026-10-23T01:01:50.248497+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -25890,7 +25890,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/52b5bf6efd1b2456183ba4726d43bf94",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -29744,7 +29744,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI adoption, automation",
       "first_seen": "2026-10-30T05:52:26.279343+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -29774,7 +29774,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/79f2987c5b43bf84cd8934d973ae37eb",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -33398,7 +33398,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "site inspections and m, project documentation",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -33426,7 +33426,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/507259e8f35d7ef8e74af928b3e12ee8",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -35156,7 +35156,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI development, Generative AI",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -35184,7 +35184,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/dd191fa709443d14886f52b48ac4baa2",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -36549,7 +36549,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Tax Compliance, Tax Provision",
       "first_seen": "2026-11-14T07:28:24.066556+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -36576,7 +36576,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/fb7aa5b7f1ae6ac9f81c05fa07194758",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -39307,9 +39307,7 @@
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "申请窗口 / 入职时间未知",
-        "尚未取得完整岗位说明"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Commencing position will be commensurate with qualifications, relevant experience, and competencies.",
@@ -39753,7 +39751,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data quality monitorin, Analytical problem-sol",
       "first_seen": "2026-10-09T00:44:59.941397+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -39783,7 +39781,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/7baa6b2a499a75cf11a6d9a540f082bd",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -42633,7 +42631,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "ERP system management, order processing",
       "first_seen": "2026-10-18T00:56:56.051228+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "graduate",
       "season": "none",
@@ -42664,7 +42662,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/2ba627ccd14d68ef07cd3fce7fe6dab3",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -43414,7 +43412,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Full-time commitment, Microsoft PowerPoint",
       "first_seen": "2026-10-08T08:56:23.300828+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -43443,7 +43441,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/54618dc8295b0eaf4201abb1b0e7301c",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -45094,7 +45092,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AIoT development, data analytics",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -45122,7 +45120,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/5aae4df6586355f711fb6612dc6e078e",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -51029,7 +51027,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Quantitative modeling, Data analysis",
       "first_seen": "2026-12-02T21:39:13.557058+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -51056,7 +51054,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/f280232fcd005fda99ec440bf9b62aa7",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -54419,7 +54417,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "actuarial analysis, pricing models",
       "first_seen": "2026-12-05T08:52:50.985674+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -54449,11 +54447,12 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/82d8b4e47e3c35ac39e868e9c1d661ae",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
-      "legacy_ids": []
+      "legacy_ids": [],
+      "changed_at": null
     },
     {
       "company": "Topin Recruitment",
@@ -55407,7 +55406,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial modeling, Financial reporting",
       "first_seen": "2026-11-25T08:39:12.525538+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -55436,7 +55435,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c475e42ec529e43409e0085622c69e3e",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -68212,7 +68211,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Financial and operatio, Data organisation and",
       "first_seen": "2026-10-11T00:42:09.822894+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "holiday",
       "season": "summer",
@@ -68241,7 +68240,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/7e1665a6cdbc68d0349e9b0fbe25049f",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -74158,7 +74157,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Retail Activations, VM Plans Coordination",
       "first_seen": "2026-10-30T05:52:26.279343+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -74186,7 +74185,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/1dde7f496d7e1544c75e65523d591a08",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -74823,7 +74822,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Retail Activations, VM Plans Coordination",
       "first_seen": "2026-10-30T05:52:26.279343+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -74851,7 +74850,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/410e3191aebb5fb8c1bcbeb30f0bd5e8",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -75081,7 +75080,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "prospecting efforts, CRM system management",
       "first_seen": "2026-10-08T08:56:23.300828+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -75109,7 +75108,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/2585157bbe3e6fed9bfcb22290439bff",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -86046,7 +86045,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Financial reporting, Data analysis",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -86073,7 +86072,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4101c192ddbf34492b3101693cd039da",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -89599,7 +89598,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Procurement support, Data analysis",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -89629,7 +89628,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c7c9d3f348e69f71ae97a6914a3d0347",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -92158,7 +92157,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "SAP reconciliation, Grant payment reportin",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -92187,7 +92186,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/7cce9898f69d2e5e38f837945e494ff4",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -94356,7 +94355,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data entry, Claims cases",
       "first_seen": "2026-11-03T06:51:21.355095+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -94384,7 +94383,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/94737a09bc4fa5deea57b35438e3f668",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -97816,7 +97815,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Microsoft Office profi, Excel expertise",
       "first_seen": "2026-11-04T06:27:06.217453+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -97844,7 +97843,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/54131856fd805a222758d08a630fdd73",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -100564,7 +100563,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial analysis, Data validation",
       "first_seen": "2026-12-05T08:52:50.985674+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -100592,11 +100591,12 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/e9d3186352bdfb454cd3a6c8119f8c2f",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
-      "legacy_ids": []
+      "legacy_ids": [],
+      "changed_at": null
     },
     {
       "company": "Ambition",
@@ -106859,7 +106859,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Digital Learning, User Experience",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -106887,7 +106887,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/b667bb6a01059647ee7e85d21c6c6aad",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -117714,8 +117714,7 @@
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "申请窗口 / 入职时间未知",
-        "尚未取得完整岗位说明"
+        "申请窗口 / 入职时间未知"
       ],
       "timing": {
         "start": "",
@@ -121452,7 +121451,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Quantitative modeling, Data analysis",
       "first_seen": "2026-12-02T21:39:13.557058+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -121479,7 +121478,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/3c9ea3d2f946a21553fdd363782cb4c0",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -125833,7 +125832,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial science, Pricing",
       "first_seen": "2026-11-12T07:14:45.541400+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -125862,7 +125861,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4431908c2f5b1db010ea4e771b6e8726",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -127673,7 +127672,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Global capital markets, Bond transactions",
       "first_seen": "2026-10-11T00:42:09.822894+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -127701,7 +127700,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c9c6c4f0929a501a9d1aa5653b88e2d0",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -134869,7 +134868,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Python programming, C++ experience",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -134897,7 +134896,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/8d63bc75c798ffc779b9e56d5d2e9e5b",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -136607,7 +136606,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "ERP system management, order processing",
       "first_seen": "2026-10-18T00:56:56.051228+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "graduate",
       "season": "none",
@@ -136638,7 +136637,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/8b7c3f4577e85613116b57f72d45e02b",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -139986,7 +139985,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "client advisory, investment analysis",
       "first_seen": "2026-10-28T01:13:13.438961+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -140014,7 +140013,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/eaba445700df2a02a0f286d5dbe12650",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -140508,7 +140507,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Corporate banking know, Wholesale banking oper",
       "first_seen": "2026-10-30T05:52:26.279343+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -140536,7 +140535,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/5b51ad811f903aa06c4312f9283f699e",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -142270,7 +142269,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "market research, data analysis",
       "first_seen": "2026-10-26T01:08:58.661490+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "holiday",
       "season": "winter",
@@ -142299,7 +142298,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/43f8758d319b0db1788411c718991b14",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -145965,7 +145964,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Full-time internship, Legal document review",
       "first_seen": "2026-10-09T00:44:59.941397+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -145995,7 +145994,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/35e1df5fbc822c6ca41e03758db2c147",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -152886,7 +152885,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Campaign Planning, Market Research",
       "first_seen": "2026-10-18T00:56:56.051228+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -152915,7 +152914,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/73f6b77be95f03d1d95abc2e3978b649",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -156078,7 +156077,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Process automation",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -156105,7 +156104,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/98e7af0d91c5c46cd18d31008f5e7e5b",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -156535,7 +156534,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI/LLM tools, Python programming",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -156563,7 +156562,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/897b1f9df4aa79c0e970d319b8ddd12c",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -159293,7 +159292,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Full-time commitment, English communication",
       "first_seen": "2026-10-25T00:54:05.798863+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -159321,7 +159320,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/02a27429ef66d0fcd9cd480fd8fac91b",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -161888,7 +161887,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Change management, Project coordination",
       "first_seen": "2026-11-07T06:54:37.627498+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -161915,7 +161914,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/76eef6281022ab80acd674dd1174506e",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -162831,7 +162830,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Machine Learning, Data Science",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "holiday",
       "season": "winter",
@@ -162858,7 +162857,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/5daf1550dd1704eef0a0b2733fe44cc8",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -163543,7 +163542,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial valuation, Pricing support",
       "first_seen": "2026-10-19T00:58:04.920967+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -163573,7 +163572,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/05a9ae950ae43a2b5f9638111d522f03",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -163698,7 +163697,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "P&L reporting, derivatives valuation",
       "first_seen": "2026-10-24T01:36:27.831799+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -163726,7 +163725,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/267f9d39cc167c5d4fa81ddf16394fe1",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -169048,7 +169047,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Alteryx workflow, Data cleansing",
       "first_seen": "2026-11-24T09:56:56.113215+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -169076,7 +169075,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/65425865625c97293199938074f3dae1",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -170016,7 +170015,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Macroeconomic analysis, Financial markets",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -170043,7 +170042,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/048f60f40a168d1e4c532cd9b7692805",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -170113,7 +170112,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "In-person training, Client portfolio manag",
       "first_seen": "2026-10-15T00:55:07.664807+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -170142,7 +170141,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/ecdb972e101f7306dde58549f2f6ef38",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -174666,6 +174665,52 @@
       "changed_at": null
     },
     {
+      "company": "Hyatt Centric",
+      "title": "Human Resources Intern - Corporate Office",
+      "url": "https://workopia.io/jobs/43b27c69cb62aac153927020aacc649a",
+      "source": "Workopia",
+      "origin": "external",
+      "posted": null,
+      "deadline": null,
+      "note": "发现线索，申请前请核对原始岗位页。",
+      "description": "Recruitment coordinati, Onboarding support",
+      "first_seen": "2026-12-06T07:38:05.742970+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
+      "last_verified": null,
+      "category": "daily",
+      "season": "none",
+      "role_tags": [],
+      "track": "business",
+      "state": "excluded",
+      "review_reasons": [
+        "非目标商科或供应链岗位",
+        "缺少目标职能证据",
+        "申请窗口 / 入职时间未知"
+      ],
+      "timing": {
+        "start": "",
+        "duration": "",
+        "days": ""
+      },
+      "requirements": [],
+      "project_years": [],
+      "location": "Hong Kong",
+      "match_evidence": [
+        "Human Resources Intern - Corporate Office"
+      ],
+      "id": "881dea9b2bf91a3dac2849f5",
+      "watchlist": false,
+      "sources": [
+        {
+          "name": "Workopia",
+          "url": "https://workopia.io/jobs/43b27c69cb62aac153927020aacc649a",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
+          "official": false
+        }
+      ],
+      "legacy_ids": []
+    },
+    {
       "company": "IMC B.V.",
       "title": "Data Center Engineer",
       "url": "https://hk.whatjobs.com/pub_api__cpl__4511240__7126?geoID=1",
@@ -176239,7 +176284,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Business development s, Client communication m",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -176267,7 +176312,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/1f268c12a39db517ddc91050ea2294fc",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -177253,7 +177298,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Visual Merchandising, Retail Operations",
       "first_seen": "2026-11-12T07:14:45.541400+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -177280,7 +177325,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/fcfc4fa55f7766b361a385c94032643a",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -178374,7 +178419,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data consolidation, Sales reporting",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -178401,7 +178446,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/a9b90fe898ec28d75fc8570857418d0d",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -179974,7 +180019,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "trend research, theme concepts",
       "first_seen": "2026-10-18T00:56:56.051228+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -180002,7 +180047,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/de6b40746046a35c5d01705b3a693359",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -183775,7 +183820,6 @@
       "track": "business",
       "state": "recheck",
       "review_reasons": [
-        "尚未取得完整岗位说明",
         "连续 30 天未获官方重新确认，待复查"
       ],
       "timing": {
@@ -183790,7 +183834,7 @@
       "project_years": [
         "2027"
       ],
-      "location": "Hong Kong, Hong Kong SAR",
+      "location": "ternship with full-time placement in our Hong Kong office upon graduation",
       "match_evidence": [
         "Machine Learning Research Internship - PhD: 2027"
       ],
@@ -184294,7 +184338,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Paid campaign planning, Digital and social med",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -184322,7 +184366,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/ffb63359439b72f3692e59ed78ebf28c",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -184741,7 +184785,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial analysis, Data compilation",
       "first_seen": "2026-10-28T01:13:13.438961+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -184770,7 +184814,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/779ba6aad6b74827576cf1707f6067dc",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -186355,7 +186399,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Multi-Platform Content, Digital Intelligence &",
       "first_seen": "2026-10-26T01:08:58.661490+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -186384,7 +186428,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/6b7d428633830732b485aad4d5f02c5d",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -189637,7 +189681,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "ERP system development, AI-powered solutions",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -189665,7 +189709,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4a62ca8d093f23bcd3bce50c11058adf",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -197216,7 +197260,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Full-time student, 6 months commitment",
       "first_seen": "2026-11-11T06:27:08.968318+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -197246,7 +197290,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/b5e5793559d56135ed2d2bdb3db5c3b2",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -198883,7 +198927,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "trade lifecycle manage, trade settlement",
       "first_seen": "2026-11-21T08:06:37.503847+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -198912,7 +198956,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/1e8769d89c40f10269d5ba5348af8adb",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -198992,7 +199036,7 @@
         "实际工作地点不在香港"
       ],
       "timing": {
-        "start": "Mon Jun 05, 2028; 10 Weeks",
+        "start": "Eligibility criteria To be eligible, you must: Be available to work full time for 10 weeks commencing June 2028 Be available for the full duration of the internship , from 5 June 2028 to 13 August 2028 Must graduate between December 2028 and June 2029 Have obtained, or expect to achieve, a minimum GPA of 4.0/5.0 or 3.2/4.0 (or overseas equivalent, as shown on your official university transcript/degree certificate) Be",
         "duration": "10 weeks",
         "days": ""
       },
@@ -199390,7 +199434,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI solution proposals, proof-of-concepts deve",
       "first_seen": "2026-10-22T00:58:05.695589+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -199418,7 +199462,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/329ced1d25245bd6654f1b4a560ad192",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -210033,7 +210077,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Internship opportunity, Hong Kong location",
       "first_seen": "2026-11-14T07:28:24.066556+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -210061,7 +210105,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/daac7519c750458702594e79d4c1f41c",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -212571,7 +212615,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Microsoft Office profi, English language profi",
       "first_seen": "2026-10-27T01:02:13.930421+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -212599,7 +212643,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/a11b72065bbc1c7a927d3da43c7f8ff2",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -228144,7 +228188,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Financial reporting, Accounting skills",
       "first_seen": "2026-11-11T06:27:08.968318+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -228171,7 +228215,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/458c85bcd343ba853a058c438f107188",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -229334,7 +229378,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Campaign Planning, Market Research",
       "first_seen": "2026-10-19T00:58:04.920967+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -229363,7 +229407,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/5f05d4178e513e6a460026d492647f8a",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -230506,7 +230550,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Part-time commitment, 2.5 to 3 days per week",
       "first_seen": "2026-10-28T01:13:13.438961+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -230534,7 +230578,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4bb0ddea282423c6639004bbffe94178",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -234617,7 +234661,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Sales support, Prospecting",
       "first_seen": "2026-11-27T08:38:21.654134+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -234644,7 +234688,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/cefe6374f92b4d3ea40e2d46992da3a6",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -238707,7 +238751,7 @@
         "实际工作地点不在香港"
       ],
       "timing": {
-        "start": "Wed Jun 07, 2028; 10 Weeks",
+        "start": "Eligibility criteria To be eligible, you must: Be available to work full time for 10 weeks commencing June 2028 Be available for the full duration of the internship , from 5 June 2028 to 13 August 2028 Be on track to graduate by December 2028 or May 2029 Have obtained, or expect to achieve, a minimum GPA of 4.0/5.0 or 3.2/4.0 (or overseas equivalent, as shown on your official university transcript/degree certificate)",
         "duration": "10 weeks",
         "days": ""
       },
@@ -240960,7 +241004,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Process improvement",
       "first_seen": "2026-11-19T07:29:09.084364+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -240987,7 +241031,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/8feecd4a06f0e3933a3ee92acf67332b",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -241209,7 +241253,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Business Development, Sales Support",
       "first_seen": "2026-11-19T07:29:09.084364+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -241236,7 +241280,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c4dcf49d017c6324afe48975b730261e",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -250024,7 +250068,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Dashboard development",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -250051,7 +250095,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/64da81d6bbf9b18734d8b9f89d62e7af",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -253680,7 +253724,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Technical competency",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -253707,7 +253751,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/cf2b7f2a817fba54e04b02125b0f8b62",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -255133,7 +255177,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, SQL",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -255160,7 +255204,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/1bdf93f95c6b0cb62d4d5a97228674eb",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -256167,7 +256211,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Corporate Secretarial, Hong Kong Companies Or",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -256196,7 +256240,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/aa09749ca3ac05a1488acc69624941e2",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -258489,7 +258533,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Client Due Diligence, KYC Compliance",
       "first_seen": "2026-11-22T06:52:38.458291+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -258517,7 +258561,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/71570835129f3e06",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -259054,7 +259098,7 @@
         "实际工作地点不在香港"
       ],
       "timing": {
-        "start": "Wed Jun 07, 2028; 10 Weeks",
+        "start": "Eligibility criteria To be eligible, you must: Be available to work full time for 10 weeks commencing June 2028 Be available for the full duration of the internship , from 5 June 2028 to 13 August 2028 Must graduate between December 2028 and June 2029 Have obtained, or expect to achieve, a minimum GPA of 4.0/5.0 or 3.2/4.0 (or overseas equivalent, as shown on your official university transcript/degree certificate) Be",
         "duration": "10 weeks",
         "days": ""
       },
@@ -265833,7 +265877,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Microsoft Power Tools, Process mapping",
       "first_seen": "2026-10-16T00:54:35.339447+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -265861,7 +265905,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/e82c0aa5e03ae5a7f1141dcd838b8f33",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -274064,7 +274108,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Corporate access coord, Compliance-approved br",
       "first_seen": "2026-11-07T06:54:37.627498+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -274091,7 +274135,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c3b819a327c50d204fa4fca00f005aac",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -274320,7 +274364,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "SQL, VBA",
       "first_seen": "2026-11-03T06:51:21.355095+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -274348,7 +274392,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/44863a84b441a4df64902b54111f9f73",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -274578,7 +274622,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "regulatory compliance, risk management",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -274606,7 +274650,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/2721229f6e1ff9df4cb8b98f007292b6",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -276231,7 +276275,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI development, Python coding",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -276259,7 +276303,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/3a67935083cf1e082656ad8c87c3054f",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -290277,7 +290321,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial analysis, Product pricing",
       "first_seen": "2026-10-13T00:46:56.936795+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -290306,7 +290350,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/2aa93440af836d5f00fc208b84752004",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -292012,7 +292056,7 @@
         "实际工作地点不在香港"
       ],
       "timing": {
-        "start": "Mon Jun 05, 2028; 10 Weeks",
+        "start": "Eligibility criteria To be eligible, you must: Be available to work full time for 10 weeks commencing June 2028 Be available for the full duration of the internship , from 5 June 2028 to 13 August 2028 Must graduate between December 2028 and June 2029 Have obtained, or expect to achieve, a minimum GPA of 4.0/5.0 or 3.2/4.0 (or overseas equivalent, as shown on your official university transcript/degree certificate) Be",
         "duration": "10 weeks",
         "days": ""
       },
@@ -297224,7 +297268,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Reinsurance pricing, Actuarial collaboratio",
       "first_seen": "2026-11-03T06:51:21.355095+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -297252,7 +297296,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/d586b7a34bcc7e7c9a254ea8a405425b",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -297894,7 +297938,7 @@
         "实际工作地点不在香港"
       ],
       "timing": {
-        "start": "Mon Jun 05, 2028; 10 Weeks",
+        "start": "Starting with a week of dedicated training led by external experts, you’ll develop a stronger understanding of financial statements, valuation approaches, modelling concepts and how live deals move from idea to execution. / Eligibility criteria To be eligible, you must: Be available to work full time for 10 weeks commencing June 2028 Be available for the full duration of the internship , from 5 June 2028 to 13 August 2028 Must graduate between December 2028 and June 2029 Have obtained, or expect to achieve, a minimum GPA of 4.0/5.0 or 3.2/4.0 (or overseas equivalent, as shown on your official university transcript/degree certificate) Be",
         "duration": "10 weeks",
         "days": ""
       },
@@ -303457,7 +303501,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Business strategy, Finance analysis",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -303484,7 +303528,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/d041d7f40efd43fe90bb8334152fe5d4",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -304906,7 +304950,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "wealth management, client relations",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -304935,7 +304979,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/dede74f0ca0d984b0d05c72580abd8f8",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -308423,7 +308467,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Playtesting observatio, Gameplay analysis",
       "first_seen": "2026-10-11T00:42:09.822894+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "holiday",
       "season": "summer",
@@ -308452,7 +308496,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/dad0026efef6573e1451665ca7d76cd8",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -310822,7 +310866,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Pharmacy degree, English proficiency",
       "first_seen": "2026-10-16T00:54:35.339447+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -310852,7 +310896,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/cfdb7a44de1dae72f1c45cc361f85cfb",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -311632,7 +311676,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial Internship, General Insurance",
       "first_seen": "2026-11-21T08:06:37.503847+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -311661,7 +311705,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/d4b40285557a79b043f442d380748d49",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -318127,7 +318171,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Macroeconomic analysis, Financial forecasting",
       "first_seen": "2026-11-10T07:22:03.868705+00:00",
-      "last_seen": "2026-12-05T08:52:50.985674+00:00",
+      "last_seen": "2026-12-06T07:38:05.742970+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -318154,7 +318198,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/3eee1e60469d6e86acd701124ea9d62f",
-          "seen_at": "2026-12-05T08:52:50.985674+00:00",
+          "seen_at": "2026-12-06T07:38:05.742970+00:00",
           "official": false
         }
       ],
@@ -320419,12 +320463,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "excluded",
+      "state": "review",
       "review_reasons": [
-        "缺少目标职能证据",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "申请窗口 / 入职时间未知",
-        "尚未取得完整岗位说明"
+        "申请窗口 / 入职时间未知"
       ],
       "timing": {
         "start": "",
@@ -331001,9 +331043,9 @@
       "name": "FreeHire 完整 ATS 职位",
       "url": "https://freehire.me/api/v1/agent/jobs/search",
       "status": "partial",
-      "message": "双路径 18 组查询，读取 12997 条（跨查询可重复）。 达到分页上限，可能截断。",
+      "message": "双路径 18 组查询，读取 14956 条（跨查询可重复）。 达到分页上限，可能截断。",
       "jobs": 0,
-      "checked_at": "2026-12-05T08:52:50.985674+00:00"
+      "checked_at": "2026-12-06T07:38:05.742970+00:00"
     },
     {
       "id": "jobspy:indeed:business analyst intern",
@@ -331703,9 +331745,9 @@
       "name": "Workopia 香港清单",
       "url": "https://raw.githubusercontent.com/workopia/Hong-Kong-Graduate-Internship-Jobs/main/README.md",
       "status": "ok",
-      "message": "读取 172 条，筛选保留 87 条；未用相对年龄推算发布日期。",
-      "jobs": 87,
-      "checked_at": "2026-12-05T08:52:50.985674+00:00"
+      "message": "读取 166 条，筛选保留 86 条；未用相对年龄推算发布日期。",
+      "jobs": 86,
+      "checked_at": "2026-12-06T07:38:05.742970+00:00"
     }
   ]
 }
