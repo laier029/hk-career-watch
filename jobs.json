@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T06:27:06.746465+00:00",
+  "updated_at": "2027-01-01T06:58:33.501955+00:00",
   "employer_count": 97,
   "health": {
-    "last_light_success": "2026-12-31T06:27:06.746465+00:00",
-    "last_attempt": "2026-12-31T06:27:06.746465+00:00",
+    "last_light_success": "2027-01-01T06:58:33.501955+00:00",
+    "last_attempt": "2027-01-01T06:58:33.501955+00:00",
     "profile": "light",
     "failed_sources": 0,
-    "new_count": 1,
+    "new_count": 2,
     "changed_count": 0,
     "last_full_success": "2026-12-26T07:03:41.685290+00:00"
   },
@@ -185,7 +185,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "recruitment coordinati, interview scheduling",
       "first_seen": "2026-11-07T06:54:37.627498+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -214,7 +214,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/ab3b5830dffda438e46900df4da8505a",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -748,7 +748,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "实际工作地点不在香港"
+        "实际工作地点不在香港",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -3168,6 +3169,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -5363,6 +5365,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -5766,8 +5769,10 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "active",
-      "review_reasons": [],
+      "state": "excluded",
+      "review_reasons": [
+        "标题项目年份已过期"
+      ],
       "timing": {
         "start": "**主要職責** * 參與營運及維修相關培訓 * 協助日常營運及技術工作 * 協助處理工程問題及進行故障排查 **入職要求** * 工程或資訊科技學位(2026 應屆畢業生) * 良好中英文書寫及溝通能力 * 具備良好分析及解難能力 * 積極主動,具學習意願 * 持有駕駛執照者優先考慮。",
         "duration": "",
@@ -8545,11 +8550,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -10992,7 +10997,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Anti-Financial Crime C, AML/CTF",
       "first_seen": "2026-12-10T14:30:23.304496+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -11019,7 +11024,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/1f269825d8ff10aae1f13377e649cd01",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -14700,10 +14705,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -17600,9 +17605,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -18208,10 +18213,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "**Start dates: rolling intake.",
@@ -18615,10 +18620,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -19133,10 +19138,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our **two-year** graduate scheme, which commences in **August 2027** .",
@@ -19819,11 +19824,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "标题项目年份已过期",
         "工作地点未明确包含香港",
-        "说明主要面向本科生，研究生资格待确认",
-        "连续 30 天未获官方重新确认，待复查"
+        "说明主要面向本科生，研究生资格待确认"
       ],
       "timing": {
         "start": "**The Program** The internship program commences with a primer course in which participants learn about BOCOM and our banking business.",
@@ -20332,7 +20337,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data consolidation, Sales reporting",
       "first_seen": "2026-11-15T06:37:14.136251+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -20360,7 +20365,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/fce04ffad1e2481b571c27abc3b13794",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -23059,8 +23064,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "标题项目年份已过期",
         "尚未取得完整岗位说明"
       ],
       "timing": {
@@ -23943,9 +23949,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -24511,7 +24517,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Market research, User insights",
       "first_seen": "2026-12-02T21:39:13.557058+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -24538,7 +24544,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/0f904014f705d033b74faa0fd65ad0da",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -25896,6 +25902,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -27981,8 +27988,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -30552,6 +30560,7 @@
       "state": "excluded",
       "review_reasons": [
         "缺少目标职能证据",
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -33176,6 +33185,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -33273,9 +33283,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -33932,11 +33942,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -34794,6 +34804,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -35782,7 +35793,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "site inspections and m, project documentation",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -35810,7 +35821,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/507259e8f35d7ef8e74af928b3e12ee8",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -36263,7 +36274,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -36742,8 +36754,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -39181,7 +39194,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Tax Compliance, Tax Provision",
       "first_seen": "2026-11-14T07:28:24.066556+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -39209,7 +39222,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/fb7aa5b7f1ae6ac9f81c05fa07194758",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -39809,7 +39822,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Hands-on experience in, Assist engineers with",
       "first_seen": "2026-10-02T16:11:10.457072+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "holiday",
       "season": "winter",
@@ -39838,7 +39851,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/6033207f9c8390e4ec80ce15b0b74cf2",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -41579,10 +41592,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "工作地点未明确包含香港",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "工作地点未明确包含香港"
       ],
       "timing": {
         "start": "",
@@ -44245,10 +44258,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -48064,10 +48077,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -48117,6 +48130,7 @@
       "state": "excluded",
       "review_reasons": [
         "缺少目标职能证据",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -48353,10 +48367,10 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "多职能项目，供应链名额和实际分配待确认",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "多职能项目，供应链名额和实际分配待确认"
       ],
       "timing": {
         "start": "The Programme will commence in December 2026 for a duration of 4 to 6 weeks. / 本計劃將於 2026 年 12 月展開,為期 4至6 星期。錄取者將獲安排到以下其中一個部門工作: * 投資部 * 風險合規部 * 法律部 **入職要求** * 本科生或研究生;就讀本地大專院校的學生將獲優先考慮 * 對香港特別行政區基本法有良好認知 * 與港投公司的願景契合,致力為香港的未來發展作出貢獻 * 具備良好的品行操守、求知精神及包容多元的開放思維 * 具有良好的團隊合作精神,願意接受新挑戰並樂於分享見解 * 注重細節並具備卓越的分析能力 * 具備良好的中英文書寫及溝通能力 * 具備良好的電腦知識,包括 Microsoft Word、Excel、PowerPoint 和中文文書處理 截止申請時間為 **2026 年 11 月 3 日下午5時正** 。",
@@ -50314,8 +50328,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -54942,7 +54957,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Quantitative modeling, Data analysis",
       "first_seen": "2026-12-02T21:39:13.557058+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -54969,7 +54984,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/f280232fcd005fda99ec440bf9b62aa7",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -55673,6 +55688,7 @@
       "state": "excluded",
       "review_reasons": [
         "缺少目标职能证据",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -58529,7 +58545,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "actuarial analysis, pricing models",
       "first_seen": "2026-12-05T08:52:50.985674+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -58559,7 +58575,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/82d8b4e47e3c35ac39e868e9c1d661ae",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -58686,7 +58702,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -59576,7 +59593,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial modeling, Financial reporting",
       "first_seen": "2026-11-25T08:39:12.525538+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -59605,7 +59622,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c475e42ec529e43409e0085622c69e3e",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -60393,11 +60410,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "通用项目，具体职能待核对",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -61266,10 +61283,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Successful applicants will start in July 2027\\.",
@@ -63207,10 +63224,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -63463,6 +63480,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -66682,10 +66700,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -69493,10 +69511,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -69599,8 +69617,9 @@
         "procurement"
       ],
       "track": "supply",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -70337,8 +70356,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -70601,7 +70621,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -70651,7 +70672,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "Commencement Date: July 2026 Internship Duration: Jul - Dec 2026 (Full Time) **Opportunities available in:** * Product Development & Pricing * Valuation & Financial Reporting * Capital Management & Reinsurance * Business Planning * Asset Liability Management * Par / RBC * And more...",
@@ -71315,7 +71337,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Pharmacy Internship, Clinical experience",
       "first_seen": "2026-12-23T06:04:10.462136+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -71343,7 +71365,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/f8df6a198708e5cf61e9aaba6b855943",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -72146,6 +72168,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -74053,6 +74076,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -74775,7 +74799,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -76995,8 +77020,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -77822,6 +77848,7 @@
       "state": "excluded",
       "review_reasons": [
         "缺少目标职能证据",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -77867,9 +77894,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -79704,10 +79731,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -79857,6 +79884,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -81546,7 +81574,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI development, ERP systems",
       "first_seen": "2026-12-09T11:27:58.122004+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -81574,7 +81602,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4c9157409bbf6d8a75332e926c60e083",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -83722,6 +83750,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -87626,10 +87655,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -88268,6 +88297,7 @@
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
         "明确资深岗位",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -89045,10 +89075,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -89792,10 +89822,10 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -90364,7 +90394,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "ESG data analysis, AI application develop",
       "first_seen": "2026-12-10T14:30:23.304496+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -90391,7 +90421,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c1cd24948cba1cbd6863fc34c530076c",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -91905,8 +91935,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -92423,7 +92454,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Trade Finance, Supply Chain Finance",
       "first_seen": "2026-12-22T06:46:08.638283+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -92450,7 +92481,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/831aa5d4ea52f27a21a87e5caffc6c90",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -93361,7 +93392,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Financial reporting, Data analysis",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -93389,7 +93420,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4101c192ddbf34492b3101693cd039da",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -96209,10 +96240,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -98101,10 +98132,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -98666,7 +98697,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "ESG Advisory, Sustainability Reporti",
       "first_seen": "2026-12-15T19:34:10.542321+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -98694,7 +98725,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/490d4e3064657a9d31d3aa8138df2564",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -99778,7 +99809,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "SAP reconciliation, Grant payment reportin",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -99807,7 +99838,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/7cce9898f69d2e5e38f837945e494ff4",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -100514,10 +100545,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -101530,6 +101561,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -102190,7 +102222,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data entry, Claims cases",
       "first_seen": "2026-11-03T06:51:21.355095+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -102218,7 +102250,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/94737a09bc4fa5deea57b35438e3f668",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -102849,6 +102881,7 @@
       "state": "excluded",
       "review_reasons": [
         "缺少目标职能证据",
+        "标题项目年份已过期",
         "尚未取得完整岗位说明"
       ],
       "timing": {
@@ -103555,10 +103588,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -104183,9 +104216,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -104286,6 +104319,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -105350,11 +105384,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -106008,7 +106042,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Microsoft Office profi, Excel expertise",
       "first_seen": "2026-11-04T06:27:06.217453+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -106036,7 +106070,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/54131856fd805a222758d08a630fdd73",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -106063,6 +106097,7 @@
       "state": "excluded",
       "review_reasons": [
         "非目标商科或供应链岗位",
+        "毕业项目年份已过期",
         "通用项目，具体职能待核对",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -107192,6 +107227,7 @@
       "state": "excluded",
       "review_reasons": [
         "非目标商科或供应链岗位",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -108298,10 +108334,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -108977,7 +109013,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial analysis, Data validation",
       "first_seen": "2026-12-05T08:52:50.985674+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -109005,7 +109041,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/e9d3186352bdfb454cd3a6c8119f8c2f",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -111381,9 +111417,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -112738,9 +112774,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "Here's to exploring, kickstarting your dream career, and joining us on your journey!",
@@ -112834,11 +112870,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "* Graduated recently, or be on track to complete your most recent relevant degree before your employment start date.",
@@ -115800,7 +115836,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Digital Learning, User Experience",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -115828,7 +115864,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/b667bb6a01059647ee7e85d21c6c6aad",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -116210,10 +116246,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -116874,8 +116910,9 @@
         "procurement"
       ],
       "track": "supply",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -117878,10 +117915,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -117929,9 +117966,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -119940,6 +119977,7 @@
       "state": "excluded",
       "review_reasons": [
         "非目标商科或供应链岗位",
+        "毕业项目年份已过期",
         "通用项目，具体职能待核对",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -120658,6 +120696,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -121204,10 +121243,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -122297,8 +122336,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -122616,6 +122656,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -123020,11 +123061,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "* Graduated recently or be on track to complete your most recent relevant degree before your employment start date.",
@@ -123576,8 +123617,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -123627,9 +123669,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -126000,10 +126042,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -129352,8 +129394,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -131289,12 +131332,12 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "要求在 2027 年 11 月之前毕业，与预计毕业时间冲突",
-        "连续 30 天未获官方重新确认，待复查"
+        "要求在 2027 年 11 月之前毕业，与预计毕业时间冲突"
       ],
       "timing": {
         "start": "July 2027 **About Corporate & Investment Banking (CIB)** We are a super-connector for many of the wo",
@@ -131499,7 +131542,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -131805,7 +131849,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Quantitative modeling, Data analysis",
       "first_seen": "2026-12-02T21:39:13.557058+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -131832,7 +131876,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/3c9ea3d2f946a21553fdd363782cb4c0",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -132396,11 +132440,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "通用项目，具体职能待核对",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -133904,6 +133948,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -134771,7 +134816,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -136352,10 +136397,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Start dates: rolling intake.",
@@ -136554,7 +136599,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial science, Pricing",
       "first_seen": "2026-11-12T07:14:45.541400+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -136583,7 +136628,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4431908c2f5b1db010ea4e771b6e8726",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -139550,10 +139595,10 @@
         "procurement"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our two-year graduate scheme, which commences in August 2027\\.",
@@ -140032,10 +140077,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "说明主要面向本科生，研究生资格待确认",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "说明主要面向本科生，研究生资格待确认"
       ],
       "timing": {
         "start": "We prefer undergraduates who can commence their co-op in February 2027 Collaborate with other intern and Synpulse consultants to create a change management deck and marketing material which will be serve as a talking point to our potential clients.",
@@ -142104,11 +142149,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -142474,9 +142519,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -144280,10 +144325,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -145670,10 +145715,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "To apply you need to be:** 1 - 3 years working experience Possess a Bachelor Degree in Business Administration or related disciplines Excellent presentation and communication skills with Good command of written and spoken English and Chinese Mature with good interpersonal skills, detail-minded, self-motivated, dedicated, enthusiastic, out-going and independent Ability to work independently and be customer-oriented Pr",
@@ -147406,10 +147451,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -149284,8 +149329,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -149700,10 +149746,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -149752,10 +149798,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "尚未取得完整岗位说明",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "尚未取得完整岗位说明"
       ],
       "timing": {
         "start": "",
@@ -150408,6 +150454,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -151076,9 +151123,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -151493,9 +151540,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -153148,8 +153195,10 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "active",
-      "review_reasons": [],
+      "state": "excluded",
+      "review_reasons": [
+        "标题项目年份已过期"
+      ],
       "timing": {
         "start": "主要職責 參與營運及維修相關培訓 協助日常營運及技術工作 協助處理工程問題及進行故障排查 入職要求 工程或資訊科技學位(2026 應屆畢業生) 良好中英文書寫及溝通能力 具備良好分析及解難能力 積極主動,具學習意願 持有駕駛執照者優先考慮。",
         "duration": "",
@@ -154389,9 +154438,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -156625,12 +156674,12 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "要求在 2027 年 11 月之前毕业，与预计毕业时间冲突",
-        "连续 30 天未获官方重新确认，待复查"
+        "要求在 2027 年 11 月之前毕业，与预计毕业时间冲突"
       ],
       "timing": {
         "start": "July 2027 **Our Global Functions** Our client-facing businesses are supported by a network of Global",
@@ -156673,7 +156722,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial modeling, Pricing analysis",
       "first_seen": "2026-12-07T08:18:30.647867+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -156703,7 +156752,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/a02a6e7e18b425d1b0bd9418d0e742d8",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -157816,7 +157865,8 @@
       "state": "excluded",
       "review_reasons": [
         "非目标商科或供应链岗位",
-        "缺少目标职能证据"
+        "缺少目标职能证据",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -158187,10 +158237,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -158953,10 +159003,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -162552,7 +162602,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "缺少目标职能证据"
+        "缺少目标职能证据",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -164499,9 +164550,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -165435,7 +165486,7 @@
         "实际工作地点不在香港",
         "不是明确的实习、学生 Placement 或正式毕业生项目",
         "要求多年专业工作经验",
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -165539,9 +165590,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "主要職責 參與營運及維修相關培訓 協助日常營運及技術工作 協助處理工程問題及進行故障排查 入職要求 工程或資訊科技學位(2026 應屆畢業生) 良好中英文書寫及溝通能力 具備良好分析及解難能力 積極主動,具學習意願 持有駕駛執照者優先考慮。",
@@ -166215,10 +166266,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -166680,8 +166731,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -166824,10 +166876,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "January/ April/ July 2027",
@@ -168539,7 +168591,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -168648,6 +168700,7 @@
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
         "明确资深岗位",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -169252,7 +169305,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Process automation",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -169280,7 +169333,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/98e7af0d91c5c46cd18d31008f5e7e5b",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -169967,10 +170020,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "in July 2027\\.",
@@ -170071,6 +170124,7 @@
       "review_reasons": [
         "实际工作地点不在香港",
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -170410,7 +170464,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Anti-Financial Crime C, Regulatory Updates",
       "first_seen": "2026-12-10T14:30:23.304496+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -170437,7 +170491,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/47620da37e484752ae8de7e9a54fb097",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -170720,11 +170774,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "* Graduated recently, or be on track to complete your most recent relevant degree before your employment start date.",
@@ -172141,9 +172195,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -172366,10 +172420,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -172621,10 +172675,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -174123,7 +174177,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Strategic Planning, Clienteling",
       "first_seen": "2026-12-23T06:04:10.462136+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -174150,7 +174204,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/ccecb95d8f791eaa4f901f59922e94c1",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -174229,6 +174283,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -174430,10 +174485,10 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -175514,7 +175569,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Change management, Project coordination",
       "first_seen": "2026-11-07T06:54:37.627498+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -175542,7 +175597,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/76eef6281022ab80acd674dd1174506e",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -176552,7 +176607,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Machine Learning, Data Science",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "holiday",
       "season": "winter",
@@ -176579,7 +176634,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/5daf1550dd1704eef0a0b2733fe44cc8",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -180151,10 +180206,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "To apply you need to be:** 1 - 3 years working experience Possess a Bachelor Degree in Business Administration or related disciplines Excellent presentation and communication skills with Good command of written and spoken English and Chinese Mature with good interpersonal skills, detail-minded, self-motivated, dedicated, enthusiastic, out-going and independent Ability to work independently and be customer-oriented Pr",
@@ -181069,7 +181124,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Visual Merchandising, Administrative Support",
       "first_seen": "2026-12-31T06:27:06.746465+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -181096,11 +181151,12 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/57870b9e48d9d3dfef84505402460cde",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
-      "legacy_ids": []
+      "legacy_ids": [],
+      "changed_at": null
     },
     {
       "company": "Arup",
@@ -183185,7 +183241,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -183345,6 +183401,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -183439,7 +183496,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Alteryx workflow, Data cleansing",
       "first_seen": "2026-11-24T09:56:56.113215+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -183467,7 +183524,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/65425865625c97293199938074f3dae1",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -183903,9 +183960,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "主要職責 參與營運及維修相關培訓 協助日常營運及技術工作 協助處理工程問題及進行故障排查 入職要求 工程或資訊科技學位(2026 應屆畢業生) 良好中英文書寫及溝通能力 具備良好分析及解難能力 積極主動,具學習意願 持有駕駛執照者優先考慮。",
@@ -184058,7 +184115,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "缺少目标职能证据"
+        "缺少目标职能证据",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -184369,9 +184427,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "主要職責 參與營運及維修相關培訓 協助日常營運及技術工作 協助處理工程問題及進行故障排查 入職要求 工程或資訊科技學位(2026 應屆畢業生) 良好中英文書寫及溝通能力 具備良好分析及解難能力 積極主動,具學習意願 持有駕駛執照者優先考慮。",
@@ -184467,7 +184525,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Macroeconomic analysis, Financial markets",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -184494,7 +184552,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/048f60f40a168d1e4c532cd9b7692805",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -184621,7 +184679,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "缺少目标职能证据"
+        "缺少目标职能证据",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -186285,7 +186344,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Investment sales, Market research",
       "first_seen": "2026-12-19T05:59:36.651902+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -186312,7 +186371,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/65b7f08220df44775e13b759a87e25e7",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -186417,6 +186476,50 @@
       ],
       "legacy_ids": [],
       "changed_at": null
+    },
+    {
+      "company": "Richemont Australia Pty Ltd",
+      "title": "Intern",
+      "url": "https://workopia.io/jobs/bed11b63c9e57d8d56f5067731f88050",
+      "source": "Workopia",
+      "origin": "external",
+      "posted": null,
+      "deadline": null,
+      "note": "发现线索，申请前请核对原始岗位页。",
+      "description": "Visual Merchandising, Administrative Tasks",
+      "first_seen": "2027-01-01T06:58:33.501955+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
+      "last_verified": null,
+      "category": "daily",
+      "season": "none",
+      "role_tags": [],
+      "track": "business",
+      "state": "review",
+      "review_reasons": [
+        "申请窗口 / 入职时间未知"
+      ],
+      "timing": {
+        "start": "",
+        "duration": "",
+        "days": ""
+      },
+      "requirements": [],
+      "project_years": [],
+      "location": "Hong Kong",
+      "match_evidence": [
+        "Intern"
+      ],
+      "id": "85e351ffeef735681ca4e0ef",
+      "watchlist": false,
+      "sources": [
+        {
+          "name": "Workopia",
+          "url": "https://workopia.io/jobs/bed11b63c9e57d8d56f5067731f88050",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
+          "official": false
+        }
+      ],
+      "legacy_ids": []
     },
     {
       "company": "Lufthansa Cargo",
@@ -188843,7 +188946,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "Commencement Date: July 2026 Internship Duration: Jul - Dec 2026 (Full Time) Opportunities available in: Product Development & Pricing Valuation & Financial Reporting Capital Management & Reinsurance Business Planning Asset Liability Management Par / RBC And more...",
@@ -189498,7 +189602,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Recruitment coordinati, Onboarding support",
       "first_seen": "2026-12-06T07:38:05.742970+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -189527,7 +189631,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/43b27c69cb62aac153927020aacc649a",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -190185,7 +190289,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "实际工作地点不在香港"
+        "实际工作地点不在香港",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -191805,7 +191910,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Financial analysis, Data reporting",
       "first_seen": "2026-12-11T15:10:55.799238+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -191832,7 +191937,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/4fba0e961fed476e36f92c920e97e72d",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -192123,11 +192228,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -192376,8 +192481,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -192473,7 +192579,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Visual Merchandising, Retail Operations",
       "first_seen": "2026-11-12T07:14:45.541400+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -192501,7 +192607,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/fcfc4fa55f7766b361a385c94032643a",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -193746,7 +193852,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data consolidation, Sales reporting",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -193774,7 +193880,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/a9b90fe898ec28d75fc8570857418d0d",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -194838,9 +194944,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -196117,10 +196223,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -197913,7 +198019,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "暑期项目不在目标申请周期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -199056,10 +199162,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -200248,7 +200354,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Paid campaign planning, Digital and social med",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -200276,7 +200382,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/ffb63359439b72f3692e59ed78ebf28c",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -202566,10 +202672,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Apply for our two-year graduate scheme, which commences in August 2027\\.",
@@ -202665,7 +202771,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -203638,7 +203745,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Client engagement, Clienteling programs",
       "first_seen": "2026-12-23T06:04:10.462136+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -203666,7 +203773,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/31b678fdf53189617c6b601880872ca1",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -205280,10 +205387,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -207402,7 +207509,8 @@
       "track": "supply",
       "state": "excluded",
       "review_reasons": [
-        "招聘活动或人才库，不是具体岗位"
+        "招聘活动或人才库，不是具体岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -208542,8 +208650,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -211768,6 +211877,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -211815,10 +211925,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -211918,10 +212028,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "说明主要面向本科生，研究生资格待确认",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "说明主要面向本科生，研究生资格待确认"
       ],
       "timing": {
         "start": "",
@@ -212944,7 +213054,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -213254,6 +213364,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -215253,10 +215364,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -215357,8 +215468,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -215987,7 +216099,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "trade lifecycle manage, trade settlement",
       "first_seen": "2026-11-21T08:06:37.503847+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -216016,7 +216128,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/1e8769d89c40f10269d5ba5348af8adb",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -218907,10 +219019,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -220218,6 +220330,7 @@
       "state": "excluded",
       "review_reasons": [
         "非目标商科或供应链岗位",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -221743,6 +221856,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -222159,7 +222273,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "实际工作地点不在香港"
+        "实际工作地点不在香港",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -222208,10 +222323,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our **two-year** graduate scheme, which commences in **August 2027** .",
@@ -224922,10 +225037,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "**Start dates: rolling intake.",
@@ -225586,6 +225701,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -226495,6 +226611,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -228281,7 +228398,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "暑期项目不在目标申请周期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -228323,7 +228440,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Internship opportunity, Hong Kong location",
       "first_seen": "2026-11-14T07:28:24.066556+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -228351,7 +228468,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/daac7519c750458702594e79d4c1f41c",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -229936,8 +230053,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -234615,6 +234733,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -235349,7 +235468,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "实际工作地点不在香港"
+        "实际工作地点不在香港",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -237192,11 +237312,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "* Graduated recently, or be on track to complete your most recent relevant degree before your employment start date.",
@@ -238359,10 +238479,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -238975,8 +239095,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -240133,7 +240254,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -240228,8 +240349,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -242018,7 +242140,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "暑期项目不在目标申请周期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -244995,10 +245117,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "** **Thursday 16** **th** **September 2027** =======================================================",
@@ -248214,7 +248336,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Financial reporting, Accounting skills",
       "first_seen": "2026-11-11T06:27:08.968318+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -248242,7 +248364,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/458c85bcd343ba853a058c438f107188",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -248578,6 +248700,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -251106,6 +251229,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -252516,9 +252640,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -253044,10 +253168,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -253147,10 +253271,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "in July 2027\\.",
@@ -253859,10 +253983,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -253913,10 +254037,10 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -255307,7 +255431,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Sales support, Prospecting",
       "first_seen": "2026-11-27T08:38:21.654134+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -255335,7 +255459,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/cefe6374f92b4d3ea40e2d46992da3a6",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -255564,7 +255688,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "实际工作地点不在香港"
+        "实际工作地点不在香港",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -255664,10 +255789,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -256179,10 +256304,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -258599,10 +258724,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our **two-year** graduate scheme, which commences in **August 2027** , and become a part of our Regulatory Supply Chain Management (RSCM) - **Sustainability team** in Hong Kong.",
@@ -262197,7 +262322,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Process improvement",
       "first_seen": "2026-11-19T07:29:09.084364+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -262225,7 +262350,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/8feecd4a06f0e3933a3ee92acf67332b",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -262403,10 +262528,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "January/ April/ July 2027",
@@ -262447,7 +262572,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Business Development, Sales Support",
       "first_seen": "2026-11-19T07:29:09.084364+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -262475,7 +262600,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c4dcf49d017c6324afe48975b730261e",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -262704,9 +262829,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -263856,10 +263981,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "说明主要面向本科生，研究生资格待确认",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "说明主要面向本科生，研究生资格待确认"
       ],
       "timing": {
         "start": "",
@@ -265224,9 +265349,9 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "主要職責 參與營運及維修相關培訓 協助日常營運及技術工作 協助處理工程問題及進行故障排查 入職要求 工程或資訊科技學位(2026 應屆畢業生) 良好中英文書寫及溝通能力 具備良好分析及解難能力 積極主動,具學習意願 持有駕駛執照者優先考慮。",
@@ -266159,10 +266284,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "尚未取得完整岗位说明",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "尚未取得完整岗位说明"
       ],
       "timing": {
         "start": "",
@@ -268848,10 +268973,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -270140,10 +270265,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "工作地点未明确包含香港",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "工作地点未明确包含香港"
       ],
       "timing": {
         "start": "",
@@ -271792,7 +271917,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Dashboard development",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -271820,7 +271945,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/64da81d6bbf9b18734d8b9f89d62e7af",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -273228,7 +273353,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "缺少目标职能证据"
+        "缺少目标职能证据",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -273427,10 +273553,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -274792,10 +274918,10 @@
         "procurement"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our two-year graduate scheme, which commences in August 2027\\.",
@@ -275233,9 +275359,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -275745,7 +275871,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Technical competency",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -275772,7 +275898,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/cf2b7f2a817fba54e04b02125b0f8b62",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -277252,7 +277378,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, SQL",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -277281,7 +277407,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/1bdf93f95c6b0cb62d4d5a97228674eb",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -277712,12 +277838,12 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "要求在 2027 年 11 月之前毕业，与预计毕业时间冲突",
-        "连续 30 天未获官方重新确认，待复查"
+        "要求在 2027 年 11 月之前毕业，与预计毕业时间冲突"
       ],
       "timing": {
         "start": "27/10/2026 Posting End Date: 31/12/2026 : **Transaction Services Graduate Programme 2027** **We part / ** **July 2027** **About Corporate & Investment Banking (CIB)** **We are a super-connector for many",
@@ -278393,7 +278519,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Corporate Secretarial, Hong Kong Companies Or",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -278422,7 +278548,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/aa09749ca3ac05a1488acc69624941e2",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -279647,6 +279773,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -280056,7 +280183,7 @@
       "track": "supply",
       "state": "excluded",
       "review_reasons": [
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -280821,7 +280948,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Client Due Diligence, KYC Compliance",
       "first_seen": "2026-11-22T06:52:38.458291+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -280849,7 +280976,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/71570835129f3e06",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -282110,10 +282237,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -282162,9 +282289,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -282267,7 +282394,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "暑期项目不在目标申请周期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -282681,7 +282808,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Financial modeling",
       "first_seen": "2026-12-18T05:27:11.935430+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -282708,7 +282835,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/03968401e7bd25a3656fa4420329896f",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -283043,6 +283170,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -283594,10 +283722,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -283649,10 +283777,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our **two-year** graduate scheme, which commences in **August 2027** .",
@@ -284566,7 +284694,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Investment materials, market outlooks",
       "first_seen": "2026-12-11T15:10:55.799238+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -284593,7 +284721,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/ef8a7b382afedde79a90c49322428b73",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -285028,6 +285156,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -285584,10 +285713,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -287359,7 +287488,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "ESG data analysis, data validation",
       "first_seen": "2026-12-08T10:57:46.837716+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -287387,7 +287516,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/2297874646c478126017f65eca9824d5",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -287978,11 +288107,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "To apply you need to be: 1 - 3 years working experience Possess a Bachelor Degree in Business Administration or related disciplines Excellent presentation and communication skills with Good command of written and spoken English and Chinese Mature with good interpersonal skills, detail-minded, self-motivated, dedicated, enthusiastic, out-going and independent Ability to work independently and be customer-oriented Prov",
@@ -289760,7 +289889,8 @@
       "state": "excluded",
       "review_reasons": [
         "招聘活动或人才库，不是具体岗位",
-        "缺少目标职能证据"
+        "缺少目标职能证据",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -290900,8 +291030,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -291924,10 +292055,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "工作地点未明确包含香港",
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期",
+        "工作地点未明确包含香港"
       ],
       "timing": {
         "start": "",
@@ -292174,7 +292305,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Python scripting, Data analysis",
       "first_seen": "2026-12-24T06:09:57.771041+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -292201,7 +292332,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/d3edf8a9fd5c7b8ed73b07e520fac12b",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -294074,8 +294205,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "标题项目年份已过期",
         "工作地点未明确包含香港"
       ],
       "timing": {
@@ -297887,7 +298019,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Corporate access coord, Compliance-approved br",
       "first_seen": "2026-11-07T06:54:37.627498+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -297915,7 +298047,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c3b819a327c50d204fa4fca00f005aac",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -298145,7 +298277,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "SQL, VBA",
       "first_seen": "2026-11-03T06:51:21.355095+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -298173,7 +298305,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/44863a84b441a4df64902b54111f9f73",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -298403,7 +298535,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "regulatory compliance, risk management",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -298431,7 +298563,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/2721229f6e1ff9df4cb8b98f007292b6",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -300202,7 +300334,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI development, Python coding",
       "first_seen": "2026-11-26T08:22:55.147940+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -300230,7 +300362,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/3a67935083cf1e082656ad8c87c3054f",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -301267,10 +301399,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "** Thursday 16 th September 2027 **Location:** Hong Kong **About Us** Schroders is a global investme",
@@ -301525,10 +301657,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -302439,10 +302571,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "in July 2027.",
@@ -302803,6 +302935,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -302904,10 +303037,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -303424,7 +303557,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "实际工作地点不在香港"
+        "实际工作地点不在香港",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -303628,10 +303762,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -304246,8 +304380,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "通用项目，具体职能待核对",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -305073,7 +305208,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -306494,10 +306630,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -306759,7 +306895,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "暑期项目不在目标申请周期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -307210,8 +307346,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -308460,10 +308597,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "in July 2027\\.",
@@ -309025,9 +309162,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -309749,10 +309886,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -309853,10 +309990,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -312011,7 +312148,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "AI integration, PCB database",
       "first_seen": "2026-12-11T15:10:55.799238+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -312040,7 +312177,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/b3f2fa12fdacb6d468be971466665f91",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -313383,6 +313520,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -314278,6 +314416,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -315209,10 +315348,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Successful applicants will start in July 2027\\.",
@@ -315681,9 +315820,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -316957,9 +317096,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -317774,7 +317913,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "毕业项目年份已过期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -318339,6 +318478,7 @@
       "state": "excluded",
       "review_reasons": [
         "缺少目标职能证据",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "尚未取得完整岗位说明"
       ],
@@ -318652,6 +318792,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -320780,11 +320921,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -322025,11 +322166,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -322076,10 +322217,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "What we offer Structured training and professional development Executive mentorship and career coaching Frontline-to-corporate rotational experience Clear career progression pathway Competitive salary package Staff purchase discounts on MUJI products Life and medical insurance coverage Other comprehensive benefits Recruitment Timeline **Stage 1:** Application period (Until 31 Dec 2026\\) **Stage 2:** Online Assessment",
@@ -322695,7 +322836,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Reinsurance pricing, Actuarial collaboratio",
       "first_seen": "2026-11-03T06:51:21.355095+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -322723,7 +322864,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/d586b7a34bcc7e7c9a254ea8a405425b",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -323001,11 +323142,11 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "尚未取得完整岗位说明",
-        "连续 30 天未获官方重新确认，待复查"
+        "尚未取得完整岗位说明"
       ],
       "timing": {
         "start": "",
@@ -323253,10 +323394,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -323812,10 +323953,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -324956,7 +325097,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data management, Material library",
       "first_seen": "2026-12-16T11:45:29.222679+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -324983,7 +325124,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/5b6220ed200e71b51d0b8077284fed84",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -325894,6 +326035,7 @@
       "state": "excluded",
       "review_reasons": [
         "不是明确的实习、学生 Placement 或正式毕业生项目",
+        "毕业项目年份已过期",
         "工作地点未明确包含香港",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
@@ -327023,10 +327165,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -327340,8 +327482,9 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "review",
+      "state": "excluded",
       "review_reasons": [
+        "标题项目年份已过期",
         "工作地点未明确包含香港",
         "说明主要面向本科生，研究生资格待确认"
       ],
@@ -328002,6 +328145,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -328305,10 +328449,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Cantonese proficiency is an advantage * Passion for pursuing a long-term career in banking and financial services * Flexibility and openness to mobility opportunities across locations and functions **Selection Process** Aptitude Test & Video Interview → Assessment Centre → Panel Interview **Timeline** * Selection Process Begins: December 2026 * Application Deadline: Q1 2027 * Programme Commencement: July 2027 Persona",
@@ -329819,7 +329963,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Business strategy, Finance analysis",
       "first_seen": "2026-12-04T01:08:03.408790+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -329846,7 +329990,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/d041d7f40efd43fe90bb8334152fe5d4",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -330511,6 +330655,7 @@
       "state": "archived",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
         "明确截止日期已过"
       ],
@@ -331326,7 +331471,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "wealth management, client relations",
       "first_seen": "2026-11-13T06:49:24.409009+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -331355,7 +331500,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/dede74f0ca0d984b0d05c72580abd8f8",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -331379,10 +331524,10 @@
       "season": "none",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "**What we expect from you** We welcome top-notch university graduates with the following attributes and competencies to join our program: * 2027 Graduates and 2026 Graduates with less than 18 months of working experience * Passion for a long-term career development in the property industry * Eagerness to gain exposure in Hong Kong and Mainland * Open-mindedness to rotate to different business functions and locations ",
@@ -332974,9 +333119,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -334774,7 +334919,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Business Process Mappi, Process Documentation",
       "first_seen": "2026-12-28T06:41:36.430835+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -334801,7 +334946,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/c559a1ede92b8bc62a050e21fc4b3f5f",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -334882,10 +335027,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our **two-year** graduate scheme, which commences in **August 2027** , and become a part of our **Quality Assurance team** in Hong Kong.",
@@ -334938,10 +335083,10 @@
         "logistics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "",
@@ -338554,7 +338699,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Actuarial Internship, General Insurance",
       "first_seen": "2026-11-21T08:06:37.503847+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -338583,7 +338728,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/d4b40285557a79b043f442d380748d49",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -339586,9 +339731,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -345413,7 +345558,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Macroeconomic analysis, Financial forecasting",
       "first_seen": "2026-11-10T07:22:03.868705+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -345441,7 +345586,7 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/3eee1e60469d6e86acd701124ea9d62f",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
@@ -345729,10 +345874,10 @@
         "analytics"
       ],
       "track": "supply",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期",
-        "连续 30 天未获官方重新确认，待复查"
+        "毕业项目年份已过期",
+        "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
         "start": "Then apply for our two-year graduate scheme, which commences in August 2027, and become a part of our Concept & Service - Procurement & Vendor Management team in Hong Kong.",
@@ -347765,6 +347910,7 @@
       "state": "excluded",
       "review_reasons": [
         "实际工作地点不在香港",
+        "毕业项目年份已过期",
         "2027 年 11 月毕业；需核对毕业窗口及正式入职日期"
       ],
       "timing": {
@@ -348747,7 +348893,7 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "暑期项目不在目标申请周期"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -350743,7 +350889,7 @@
       "note": "发现线索，申请前请核对原始岗位页。",
       "description": "Data analysis, Spreadsheet modeling",
       "first_seen": "2026-12-11T15:10:55.799238+00:00",
-      "last_seen": "2026-12-31T06:27:06.746465+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
       "last_verified": null,
       "category": "daily",
       "season": "none",
@@ -350770,12 +350916,56 @@
         {
           "name": "Workopia",
           "url": "https://workopia.io/jobs/baf7d5463513e7be0906c97d2d68e4fa",
-          "seen_at": "2026-12-31T06:27:06.746465+00:00",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
           "official": false
         }
       ],
       "legacy_ids": [],
       "changed_at": null
+    },
+    {
+      "company": "Huatai Securities (HK)",
+      "title": "Finance - Campus Intern",
+      "url": "https://workopia.io/jobs/fb168181b23e1f529a1f08aee65aab24",
+      "source": "Workopia",
+      "origin": "external",
+      "posted": null,
+      "deadline": null,
+      "note": "发现线索，申请前请核对原始岗位页。",
+      "description": "Financial Analysis, Valuation",
+      "first_seen": "2027-01-01T06:58:33.501955+00:00",
+      "last_seen": "2027-01-01T06:58:33.501955+00:00",
+      "last_verified": null,
+      "category": "daily",
+      "season": "none",
+      "role_tags": [],
+      "track": "business",
+      "state": "review",
+      "review_reasons": [
+        "申请窗口 / 入职时间未知"
+      ],
+      "timing": {
+        "start": "",
+        "duration": "",
+        "days": ""
+      },
+      "requirements": [],
+      "project_years": [],
+      "location": "Hong Kong",
+      "match_evidence": [
+        "Finance - Campus Intern"
+      ],
+      "id": "facc546379ce07fa55c9ec80",
+      "watchlist": false,
+      "sources": [
+        {
+          "name": "Workopia",
+          "url": "https://workopia.io/jobs/fb168181b23e1f529a1f08aee65aab24",
+          "seen_at": "2027-01-01T06:58:33.501955+00:00",
+          "official": false
+        }
+      ],
+      "legacy_ids": []
     },
     {
       "company": "Sleek",
@@ -351159,9 +351349,9 @@
       "season": "winter",
       "role_tags": [],
       "track": "business",
-      "state": "recheck",
+      "state": "excluded",
       "review_reasons": [
-        "连续 30 天未获官方重新确认，待复查"
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "",
@@ -352527,7 +352717,8 @@
       "track": "business",
       "state": "excluded",
       "review_reasons": [
-        "非目标商科或供应链岗位"
+        "非目标商科或供应链岗位",
+        "标题项目年份已过期"
       ],
       "timing": {
         "start": "is for (H2) June to December 2026 (Full Time / Part Time internships available) Key Responsibilities",
@@ -359300,10 +359491,10 @@
       "id": "freehire",
       "name": "FreeHire 完整 ATS 职位",
       "url": "https://freehire.me/api/v1/agent/jobs/search",
-      "status": "ok",
-      "message": "双路径 18 组查询，读取 8337 条（跨查询可重复）。",
+      "status": "partial",
+      "message": "双路径 18 组查询，读取 15722 条（跨查询可重复）。 达到分页上限，可能截断。",
       "jobs": 0,
-      "checked_at": "2026-12-31T06:27:06.746465+00:00"
+      "checked_at": "2027-01-01T06:58:33.501955+00:00"
     },
     {
       "id": "jobspy:indeed:business analyst intern",
@@ -360003,9 +360194,9 @@
       "name": "Workopia 香港清单",
       "url": "https://raw.githubusercontent.com/workopia/Hong-Kong-Graduate-Internship-Jobs/main/README.md",
       "status": "ok",
-      "message": "读取 124 条，筛选保留 68 条；未用相对年龄推算发布日期。",
-      "jobs": 68,
-      "checked_at": "2026-12-31T06:27:06.746465+00:00"
+      "message": "读取 127 条，筛选保留 69 条；未用相对年龄推算发布日期。",
+      "jobs": 69,
+      "checked_at": "2027-01-01T06:58:33.501955+00:00"
     }
   ]
 }
